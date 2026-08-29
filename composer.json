@@ -1,0 +1,35 @@
+{
+    "name": "asterisqu/web-application",
+    "description": "Web applicatuon",
+    "type": "webapp",
+    "license": "MIT",
+    "authors": [
+        {
+            "name": "Vincent Plateel",
+            "email": "vincent.plateel@asterisqu.com"
+        }
+    ],
+    "homepage": "https://asterisqu.com",
+    "require": {
+        "asterisqu/php-sdk": "@dev"
+    },
+    "autoload": {
+        "psr-4": {
+            "App\\": "src/"
+        }
+    },
+    "config": {
+        "allow-plugins": {
+            "php-http/discovery": true
+        }
+    },
+    "repositories": [
+      {
+          "type": "path",
+          "url": "../php-sdk",
+          "options": {
+              "symlink": true
+          }
+      }
+    ]
+}
